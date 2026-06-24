@@ -1,2 +1,2 @@
 # TRACE
-A Single Model Open Vocabulary Change Detection Algorithm
+A single model open vocabulary change detection algorithm, the code will be published after the paper is received.
