@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68,<81", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trace-ovcd"
+version = "0.1.0"
+description = "TRACE: text-guided remote-sensing open-vocabulary change detection"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "opencv-python",
+  "Pillow",
+  "setuptools>=68,<81",
+  "timm>=1.0.17",
+  "torch",
+  "torchvision",
+  "tqdm",
+  "ftfy==6.1.1",
+  "regex",
+  "iopath>=0.1.10",
+  "typing_extensions",
+  "huggingface_hub"
+]
+
+[project.scripts]
+trace-ovcd = "trace_ovcd.cli:main"
+trace-selector = "trace_ovcd.cli:validate_selector"
+
+[tool.setuptools]
+packages = ["trace_ovcd", "trace_ovcd.configs", "tools"]
+
+[tool.setuptools.package-data]
+trace_ovcd = ["configs/thing_stuff_anchors.json"]
