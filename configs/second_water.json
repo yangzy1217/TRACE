@@ -1,0 +1,19 @@
+{
+  "_dataset": "SECOND - water",
+  "img_a": "./data/SECOND/test/A",
+  "img_b": "./data/SECOND/test/B",
+  "sam_ckpt": "./checkpoints/sam3.pt",
+  "out_dir": "./results/trace_second_water",
+  "prompt": "water surface",
+  "direction": "both",
+  "tau_region": 0.12,
+  "min_area": 64,
+  "conf": 0.15,
+  "veto_cover": 0.6,
+  "feat_unchanged_thr": 0.6,
+  "ctr_iou_thr": 0.9,
+  "ctr_max_blobs": 64,
+  "ctr_box_dilation": 1.2,
+  "iou_match_thr": 0.3,
+  "feat_multiscale": true
+}
